@@ -22,8 +22,6 @@ I've considered starting a blog several times in the past, but somehow a blog ne
 
 The Keep is deliberately not a polished blog: unfinished work is welcome here.
 
-
-
 ## Why a dungeon
 
 Because I like the theme and analogy. :)
@@ -31,8 +29,6 @@ Because I like the theme and analogy. :)
 Whenever you start or expand a software project you're essentially opening up a new room. Most of the time you have no idea how big the room actually will be: You're essentially digging into the darkness and trying to find your way. With the rise of LLMs, we can dig a lot faster than ever before – but that doesn't automatically improve our vision in the dark.
 
 As a computer scientist, I tend to see software projects as modular, evolving and hardened structures, which in turn are made from other software projects (yes, we computer scientists love recursion). These structures have to fit their purpose and need hardened walls, because the outside world can be quite a hazard for them.
-
-
 
 ## What you will find here
 
@@ -49,8 +45,6 @@ Unfinished is publishable – so some of the things you find here may not make s
 Most chambers contain a little "lore" section and a longer, technical explanation. The lore is meant to set the scene and provide a quick introduction to the chamber's content.
 
 As chambers emerge, I want to structure them into wings for easier navigation. This may change over time – architecture evolves. Dungeons – as software – need proper refactoring.
-
-
 
 ## Get in touch
 
