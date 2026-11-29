@@ -1,7 +1,7 @@
 ---
 layout: layouts/page.vto
 url: /about/
-publicationStatus: draft
+publicationStatus: published
 footerNav: about
 navOrder: 1
 navLabel: About
